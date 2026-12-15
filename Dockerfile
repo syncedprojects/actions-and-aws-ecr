@@ -1,2 +1,1 @@
-# Dockerfile
 FROM nginx:latest
