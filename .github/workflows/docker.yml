@@ -1,5 +1,5 @@
 ---
-name: Build a docker image and push it to AWS ECR
+name: Build a docker image and push it to AWS ECR (2)
 on: [push]
 
 jobs:
